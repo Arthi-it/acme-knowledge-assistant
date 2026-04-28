@@ -1,0 +1,71 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+
+# =========================
+# FastAPI / Uvicorn
+# =========================
+*.pid
+
+# =========================
+# Data / RAG artifacts (IMPORTANT)
+# =========================
+data/faiss_index/
+data/processed/
+data/bm25.pkl
+
+# =========================
+# Model / Embedding caches
+# =========================
+*.cache/
+huggingface/
+models/
+.fastembed_cache/
+
+# =========================
+# PyTorch / ML artifacts (if ever used)
+# =========================
+*.pt
+*.pth
+
+# =========================
+# Environment variables
+# =========================
+.env
+.env.*
+
+# =========================
+# UV / packaging
+# =========================
+uv.lock

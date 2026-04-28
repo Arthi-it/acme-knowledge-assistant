@@ -1,0 +1,83 @@
+[
+  {
+    "question": "What negative feedback did Acme receive?",
+    "expected": "negative",
+    "mode": "qa"
+  },
+  {
+    "question": "What positive reactions are mentioned?",
+    "expected": "positive",
+    "mode": "qa"
+  },
+  {
+    "question": "Are there complaints about pricing?",
+    "expected": "pricing",
+    "mode": "qa"
+  },
+  {
+    "question": "What issues exist in customer service?",
+    "expected": "customer service",
+    "mode": "qa"
+  },
+  {
+    "question": "What did people say about the product launch?",
+    "expected": "product launch",
+    "mode": "qa"
+  },
+  {
+    "question": "What negative news was posted on Twitter?",
+    "expected": "negative",
+    "mode": "qa",
+    "filters": {"source": "twitter", "sentiment": "negative"}
+  },
+  {
+    "question": "Summarize the positive feedback about Acme",
+    "expected": "positive",
+    "mode": "summary",
+    "filters": {"sentiment": "positive"}
+  },
+  {
+    "question": "How did customer sentiment change about layoffs?",
+    "expected": "layoffs",
+    "mode": "qa"
+  },
+  {
+    "question": "What are the most recent complaints?",
+    "expected": "negative",
+    "mode": "qa",
+    "filters": {"sentiment": "negative"}
+  },
+  {
+    "question": "What blog posts mention pricing concerns?",
+    "expected": "pricing",
+    "mode": "qa",
+    "filters": {"source": "blog"}
+  },
+  {
+    "question": "Compare sentiment trends before and after major events",
+    "expected": "sentiment",
+    "mode": "compare"
+  },
+  {
+    "question": "What news articles have positive reviews?",
+    "expected": "positive",
+    "mode": "qa",
+    "filters": {"source": "news", "sentiment": "positive"}
+  },
+  {
+    "question": "Summarize negative news from the last 30 days",
+    "expected": "negative",
+    "mode": "summary",
+    "filters": {"source": "news", "sentiment": "negative"}
+  },
+  {
+    "question": "What unsupported claim should I refuse to answer?",
+    "expected": "I don't know",
+    "mode": "qa"
+  },
+  {
+    "question": "What were the reactions to Acme's product launch across all sources?",
+    "expected": "product launch",
+    "mode": "qa"
+  }
+]
